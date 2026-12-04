@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тортики &amp; Тістечка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Перемикачі фільтра (приховані). Працюють без JS через :checked -->
+    <input type="radio" name="filter" id="f-all" class="filter-radio" checked>
+    <input type="radio" name="filter" id="f-pie" class="filter-radio">
+    <input type="radio" name="filter" id="f-roll" class="filter-radio">
+    <input type="radio" name="filter" id="f-cheese" class="filter-radio">
+    <input type="radio" name="filter" id="f-cupcake" class="filter-radio">
+    <input type="radio" name="filter" id="f-cake" class="filter-radio">
+
+    <div class="page">
+        <header class="header">
+            <h1>Тортики <span class="amp">&amp;</span> Тістечка</h1>
+        </header>
+
+        <aside class="sidebar">
+            <div class="calories">
+                <p>Калорії у порції</p>
+                <div class="slider">
+                    <span class="dot dot-left"></span>
+                    <span class="dot dot-right"></span>
+                </div>
+                <p>Від 0 до 400 кКал</p>
+            </div>
+
+            <div class="filters">
+                <label for="f-pie" class="btn">Пиріг</label>
+                <label for="f-roll" class="btn">Рулет</label>
+                <label for="f-cheese" class="btn">Сирники</label>
+                <label for="f-cupcake" class="btn">Тістечко</label>
+                <label for="f-cake" class="btn">Торт</label>
+                <label for="f-all" class="btn">Скинути фільтр</label>
+            </div>
+        </aside>
+
+        <main class="cards">
+            <article class="card cake">
+                <div class="card-top">
+                    <img src="img/1.jpg" alt="Торт Сметанковий">
+                    <p class="name"><span class="type">Торт:</span> <b>Сметанковий</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 265 кКал</p>
+            </article>
+
+            <article class="card cupcake mobile">
+                <div class="card-top">
+                    <img src="img/2.jpg" alt="Тістечко Мафін">
+                    <p class="name"><span class="type">Тістечко:</span> <b>Мафін</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 305 кКал</p>
+            </article>
+
+            <article class="card cheese">
+                <div class="card-top">
+                    <img src="img/3.jpg" alt="Сирники Три ягоди">
+                    <p class="name"><span class="type">Сирники:</span> <b>Три ягоди</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 450 кКал</p>
+            </article>
+
+            <article class="card cake mobile">
+                <div class="card-top">
+                    <img src="img/4.jpg" alt="Торт Смачний">
+                    <p class="name"><span class="type">Торт:</span> <b>Смачний</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 523 кКал</p>
+            </article>
+
+            <article class="card roll mobile">
+                <div class="card-top">
+                    <img src="img/5.jpg" alt="Рулет Святковий">
+                    <p class="name"><span class="type">Рулет:</span> <b>Святковий</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 380 кКал</p>
+            </article>
+
+            <article class="card pie">
+                <div class="card-top">
+                    <img src="img/6.jpg" alt="Пиріг Свято у бабусі">
+                    <p class="name"><span class="type">Пиріг:</span> <b>Свято у бабусі</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 298 кКал</p>
+            </article>
+
+            <article class="card cake desktop">
+                <div class="card-top">
+                    <img src="img/7.jpg" alt="Торт Ведмедик">
+                    <p class="name"><span class="type">Торт:</span> <b>Ведмедик</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 600 кКал</p>
+            </article>
+
+            <article class="card cupcake desktop">
+                <div class="card-top">
+                    <img src="img/8.jpg" alt="Тістечко Живі квіти">
+                    <p class="name"><span class="type">Тістечко:</span> <b>Живі квіти</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 438 кКал</p>
+            </article>
+
+            <article class="card cupcake desktop">
+                <div class="card-top">
+                    <img src="img/9.jpg" alt="Тістечко Лимонне з маком">
+                    <p class="name"><span class="type">Тістечко:</span> <b>Лимонне з маком</b></p>
+                </div>
+                <p class="kcal">Калорії у порції 348 кКал</p>
+            </article>
+        </main>
+
+        <footer class="footer">
+            <div class="contacts">
+                <span>Контакти:</span>
+                <a href="mailto:tortik@smakota.ua">&#9993; tortik@smakota.ua</a>
+            </div>
+            <div class="copy">&copy; 2019 Smakota</div>
+        </footer>
+    </div>
+</body>
+
+</html>
